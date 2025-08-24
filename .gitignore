@@ -1,0 +1,15 @@
+tt.*
+.tests
+doc/tags
+debug
+.repro
+foo.*
+*.log
+data
+lazy-lock.json
+state/
+cache/
+.netrwhist
+Session.vim
+tags
+.DS_Store
